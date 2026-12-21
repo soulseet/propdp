@@ -33,7 +33,7 @@ VARIANTS = {                                                     # the take-prof
 }
 VARIANT_LABELS = {"A_close_tp": "close-only floor", "C_close_lock_dll_tp": "close-only + lock + DLL",
                   "D_intraday_tp": "intraday floor", "E_firm_tp": "intraday + lock + DLL",
-                  "E_firm_hold": "as E, no take-profit"}
+                  "E_firm_hold": "same, no take-profit"}
 RHOS = (0.0, 0.05, 0.10, 0.20)
 TABLE_RHOS = (0.0, 0.10)
 CAPS = (3000.0, 6000.0, 12000.0, 24000.0)
@@ -258,7 +258,7 @@ def write_tables(res: dict, out: Path) -> None:
     cols = [(v, r) for v in VARIANTS for r in TABLE_RHOS]
     lines = ["\\begin{table}[t]\\centering\\small",
              "\\caption{Pass probability by sizing method (90 days, target \\$3{,}000, trailing \\$2{,}000, daily loss "
-             "limit \\$1{,}000 where used, take-profit at the target except in the last column pair; lattice "
+             "limit (DLL) \\$1{,}000 where used, take-profit at the target except in the last column pair; lattice "
              "$\\Delta{=}50$, sizes up to \\$12{,}000 daily sd). Heuristics are tuned over $c$. $\\rho$ is the daily "
              "Sharpe ratio. The last two rows run the solved policy and the best fixed size in the continuous model "
              "(5 seeds). All values are computed from the model.}\\label{tab:main}",

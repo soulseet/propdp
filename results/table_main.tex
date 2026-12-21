@@ -1,7 +1,7 @@
 \begin{table}[t]\centering\small
-\caption{Pass probability by sizing method (90 days, target \$3{,}000, trailing \$2{,}000, daily loss limit \$1{,}000 where used, take-profit at the target except in the last column pair; lattice $\Delta{=}50$, sizes up to \$12{,}000 daily sd). Heuristics are tuned over $c$. $\rho$ is the daily Sharpe ratio. The last two rows run the solved policy and the best fixed size in the continuous model (5 seeds). All values are computed from the model.}\label{tab:main}
+\caption{Pass probability by sizing method (90 days, target \$3{,}000, trailing \$2{,}000, daily loss limit (DLL) \$1{,}000 where used, take-profit at the target except in the last column pair; lattice $\Delta{=}50$, sizes up to \$12{,}000 daily sd). Heuristics are tuned over $c$. $\rho$ is the daily Sharpe ratio. The last two rows run the solved policy and the best fixed size in the continuous model (5 seeds). All values are computed from the model.}\label{tab:main}
 \resizebox{\textwidth}{!}{\begin{tabular}{lcccccccccc}\toprule
-rules & \multicolumn{2}{c}{close-only floor} & \multicolumn{2}{c}{close-only + lock + DLL} & \multicolumn{2}{c}{intraday floor} & \multicolumn{2}{c}{intraday + lock + DLL} & \multicolumn{2}{c}{as E, no take-profit}\\
+rules & \multicolumn{2}{c}{close-only floor} & \multicolumn{2}{c}{close-only + lock + DLL} & \multicolumn{2}{c}{intraday floor} & \multicolumn{2}{c}{intraday + lock + DLL} & \multicolumn{2}{c}{same, no take-profit}\\
 $\rho$ & 0 & 0.1 & 0 & 0.1 & 0 & 0.1 & 0 & 0.1 & 0 & 0.1\\\midrule
 Best fixed size & 0.815 & 0.835 & 0.400 & 0.563 & 0.400 & 0.504 & 0.400 & 0.523 & 0.265 & 0.505\\
 Largest size & 0.815 & 0.835 & 0.400 & 0.410 & 0.400 & 0.410 & 0.400 & 0.410 & 0.121 & 0.136\\
