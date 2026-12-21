@@ -36,3 +36,6 @@ Gohar, A. (2026). *Exact Optimal Position Sizing for Trailing-Drawdown Trading E
 Intraday Monitoring, and the Zero-Skill Ceiling.* Manuscript. https://github.com/soulseet/propdp
 
 Builds on Hall, N. (2026), arXiv:2609.14859. See `THIRD_PARTY_NOTICES.md`.
+
+## Licence
+MIT, see `LICENSE`. `hall_algorithm_mc` is based on code by Nicholas Hall, also MIT; see `THIRD_PARTY_NOTICES.md`.
