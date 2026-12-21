@@ -1,0 +1,10 @@
+\begin{table}[t]\centering\small
+\caption{Reproduction of the three benchmark cells of \citet{hall2026gate}, Table 5 (\S4.3; the author's verification script calls them Table 3). Close-only trailing floor, 2{,}000-day horizon. ``Reimpl.'' is our reimplementation of the published simulation procedure. Monte Carlo: 10 seeds of 40{,}000 paths, mean and 95\% interval across seeds. Lattice: exact solution at step $\Delta$, extrapolated linearly to $\Delta\to0$.}\label{tab:repro}
+\resizebox{\textwidth}{!}{\begin{tabular}{lccccccc}\toprule
+cell $(\mu,\sigma,f)$ & fixed barrier & published & reimpl., his seed & reimpl., 10 seeds & ours, MC & lattice $\Delta{=}50/25/12.5$ & extrapolated\\\midrule
+(5,100,10) & 0.871 & 0.731 & 0.731 & 0.718 [0.717, 0.719] & 0.718 [0.717, 0.720] & 0.713 / 0.716 / 0.717 & 0.719\\
+(10,150,5) & 0.841 & 0.691 & 0.691 & 0.679 [0.677, 0.680] & 0.679 [0.678, 0.681] & 0.674 / 0.677 / 0.678 & 0.679\\
+(2,80,20) & 0.746 & 0.580 & 0.580 & 0.565 [0.564, 0.566] & 0.566 [0.564, 0.567] & 0.561 / 0.563 / 0.564 & 0.565\\
+\midrule\multicolumn{8}{l}{Zero-skill pass probability, best fixed size on the coarse grid of the author's verification script (90 days, lattice): $f=1$: 0.330, $f=5$: 0.402, $f=20$: 0.453}\\
+\multicolumn{8}{l}{(The script checks the range 0.33--0.49; the paper reports 0.36--0.47 on the finer grid of its Figure 2, \S5.3, which we did not rerun.)}\\
+\bottomrule\end{tabular}}\end{table}
