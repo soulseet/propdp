@@ -1,3 +1,4 @@
 __pycache__/
 .pytest_cache/
 results/RESULTS_quick.json
+forty_percent_test/results/fig_test.pdf

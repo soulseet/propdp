@@ -1,0 +1,11 @@
+\begin{tabular}{lccccccc}\toprule
+ & & \multicolumn{3}{c}{best pass probability} & \multicolumn{3}{c}{effective days of 90}\\
+daily Sharpe ratio & 0 (size) & 0.05 & 0.1 & 0.2 & 0.05 & 0.1 & 0.2\\\midrule
+Fixed limit & 0.400 & 0.587 & 0.757 & 0.950 & 90 & 90 & 90\\
+Trails the live high & 0.223 & 0.387 & 0.574 & 0.872 & 90 & 90 & 90\\
+Trails the live high, locks at the start & 0.245 & 0.415 & 0.602 & 0.886 & 90 & 90 & 90\\
+\midrule
+Fixed limit, daily loss limit & 0.400 & 0.586 & 0.754 & 0.948 & 89 & 89 & 89\\
+Trails the closing high, locks at the start & 0.400 & 0.534 & 0.677 & 0.905 & 46 & 51 & 61\\
+Same, with a daily loss limit & 0.400 & 0.534 & 0.676 & 0.904 & 46 & 51 & 61\\
+\bottomrule\end{tabular}
