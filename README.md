@@ -74,7 +74,7 @@ Monitoring, and the Zero-Skill Ceiling.* Manuscript. https://github.com/soulseet
 Both build on Hall, N. (2026), arXiv:2609.14859. See `THIRD_PARTY_NOTICES.md`.
 
 ## AI use
-AI tools (Claude and Codex) were used in preparing the code and text. The author takes responsibility for the content.
+Claude (Anthropic) derived the proofs, wrote the code and drafted the text. Codex (OpenAI) checked the results. The author directed and reviewed the work and takes full responsibility for it. No human expert has checked the proofs.
 
 ## Licence
 MIT, see `LICENSE`. `hall_algorithm_mc` is based on code by Nicholas Hall, also MIT; see `THIRD_PARTY_NOTICES.md`.
